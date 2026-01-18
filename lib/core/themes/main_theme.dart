@@ -14,7 +14,9 @@ class AppTheme {
       scaffoldBackgroundColor: AppColors.lightYellow,
       canvasColor: AppColors.lightYellow,
       fontFamily: 'JuliusSansOne',
-      textTheme: TextTheme(bodyMedium: TextStyle(color: cs.onSurface)),
+      textTheme: TextTheme(
+        bodyMedium: TextStyle(color: cs.onSurface, fontWeight: FontWeight.bold),
+      ),
     );
   }
 }

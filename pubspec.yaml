@@ -28,6 +28,8 @@ environment:
 # the latest version available on pub.dev. To see which dependencies have newer
 # versions available, run `flutter pub outdated`.
 dependencies:
+  http: ^1.2.0
+  fl_chart: ^0.68.0
   flutter:
     sdk: flutter
 
@@ -63,6 +65,8 @@ flutter:
 
   assets:
     - lib/core/assets/images/
+    - lib/core/assets/mocks/queue_snapshots.json
+    - lib/core/assets/mocks/queue_snapshots_2.json
 
   fonts:
     - family: JuliusSansOne

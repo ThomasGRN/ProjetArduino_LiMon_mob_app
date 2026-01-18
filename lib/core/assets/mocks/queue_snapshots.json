@@ -1,0 +1,54 @@
+[
+    {
+        "people": 2,
+        "receivedAt": "Sun, 18 Jan 2026 13:00:00 GMT"
+    },
+    {
+        "people": 4,
+        "receivedAt": "Sun, 18 Jan 2026 13:02:00 GMT"
+    },
+    {
+        "people": 6,
+        "receivedAt": "Sun, 18 Jan 2026 13:04:00 GMT"
+    },
+    {
+        "people": 9,
+        "receivedAt": "Sun, 18 Jan 2026 13:06:00 GMT"
+    },
+    {
+        "people": 12,
+        "receivedAt": "Sun, 18 Jan 2026 13:08:00 GMT"
+    },
+    {
+        "people": 15,
+        "receivedAt": "Sun, 18 Jan 2026 13:10:00 GMT"
+    },
+    {
+        "people": 18,
+        "receivedAt": "Sun, 18 Jan 2026 13:12:00 GMT"
+    },
+    {
+        "people": 20,
+        "receivedAt": "Sun, 18 Jan 2026 13:14:00 GMT"
+    },
+    {
+        "people": 17,
+        "receivedAt": "Sun, 18 Jan 2026 13:16:00 GMT"
+    },
+    {
+        "people": 14,
+        "receivedAt": "Sun, 18 Jan 2026 13:18:00 GMT"
+    },
+    {
+        "people": 11,
+        "receivedAt": "Sun, 18 Jan 2026 13:20:00 GMT"
+    },
+    {
+        "people": 8,
+        "receivedAt": "Sun, 18 Jan 2026 13:22:00 GMT"
+    },
+    {
+        "people": 5,
+        "receivedAt": "Sun, 18 Jan 2026 13:24:00 GMT"
+    }
+]
